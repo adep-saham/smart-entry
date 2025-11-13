@@ -1,3 +1,5 @@
-Repository : adep-saham/smart-entry
-Branch     : main
-Main file  : app.py
+streamlit
+pandas
+numpy
+openpyxl
+
